@@ -6,6 +6,8 @@ This project examines three aspects of hybrid neural-network training: validatio
 
 Had the opportunity to present it at the **Centre for Quantum Technologies (CQT)** as part of a weekly team meet. The [presentation slides](CQT_presentation_6.pdf) provide an overview of the study.
 
+preprint: https://assets-eu.researchsquare.com/files/rs-7093575/v1_covered_811b1db0-a76f-4b3b-8c4e-e4ca2e3af16d.pdf
+
 ## Study setup
 
 The hybrid predictor combines a classical preprocessor, a parameterized quantum circuit, and a classical regression readout:
